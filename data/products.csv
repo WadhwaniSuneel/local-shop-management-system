@@ -1,0 +1,51 @@
+product_id,product_name,category,cost_price_pkr,selling_price_pkr,opening_stock,reorder_level,supplier_id,unit_margin_pkr
+P001,Milk 1L,Dairy,93,122,99,9,SUP006,29
+P002,Yogurt 500g,Dairy,390,484,44,6,SUP006,94
+P003,Butter 200g,Dairy,267,327,118,12,SUP006,60
+P004,Cheese 200g,Dairy,316,450,105,9,SUP006,134
+P005,Cream 250ml,Dairy,267,315,60,13,SUP006,48
+P006,Eggs Dozen,Dairy,317,383,77,9,SUP006,66
+P007,Milk Powder 400g,Dairy,228,292,46,14,SUP006,64
+P008,Bread,Bakery,57,69,51,11,SUP001,12
+P009,Bun Pack,Bakery,74,99,97,5,SUP001,25
+P010,Rusk 250g,Bakery,288,342,90,13,SUP001,54
+P011,Cake Slice,Bakery,212,278,43,10,SUP001,66
+P012,Biscuits Family Pack,Bakery,45,63,96,12,SUP001,18
+P013,Paratha Pack,Bakery,279,327,96,9,SUP001,48
+P014,Rice 1kg,Grocery,239,320,32,10,SUP007,81
+P015,Sugar 1kg,Grocery,510,725,43,12,SUP007,215
+P016,Flour 1kg,Grocery,324,449,79,12,SUP007,125
+P017,Cooking Oil 1L,Grocery,705,849,66,11,SUP007,144
+P018,Lentils 1kg,Grocery,473,642,98,14,SUP007,169
+P019,Salt 800g,Grocery,310,414,102,14,SUP007,104
+P020,Spice Mix 100g,Grocery,231,288,86,6,SUP007,57
+P021,Tea 200g,Grocery,515,756,44,13,SUP007,241
+P022,Coffee 100g,Grocery,573,717,70,12,SUP007,144
+P023,Bottled Water 1.5L,Beverages,85,112,99,10,SUP004,27
+P024,Juice 1L,Beverages,133,188,48,6,SUP004,55
+P025,Soft Drink 1.5L,Beverages,118,154,89,14,SUP004,36
+P026,Tea Bottle,Beverages,153,187,80,11,SUP004,34
+P027,Energy Drink,Beverages,146,187,78,13,SUP004,41
+P028,Chips Small,Snacks,62,90,58,9,SUP002,28
+P029,Chips Family Pack,Snacks,186,247,45,15,SUP002,61
+P030,Chocolate Bar,Snacks,157,217,103,5,SUP002,60
+P031,Candy Pack,Snacks,159,217,52,9,SUP002,58
+P032,Nuts 100g,Snacks,134,172,73,13,SUP002,38
+P033,Noodles Pack,Snacks,188,250,88,9,SUP002,62
+P034,Soap Bar,Personal Care,384,541,57,5,SUP005,157
+P035,Shampoo 180ml,Personal Care,99,122,33,12,SUP005,23
+P036,Toothpaste 100g,Personal Care,235,332,111,10,SUP005,97
+P037,Toothbrush,Personal Care,494,614,39,10,SUP005,120
+P038,Hand Wash 250ml,Personal Care,242,323,47,8,SUP005,81
+P039,Tissue Box,Personal Care,346,464,85,15,SUP005,118
+P040,Detergent 1kg,Household,59,84,57,15,SUP008,25
+P041,Dishwash Liquid 500ml,Household,219,272,112,10,SUP008,53
+P042,Floor Cleaner 1L,Household,174,204,50,13,SUP008,30
+P043,Garbage Bags,Household,153,201,93,13,SUP008,48
+P044,Matchbox Pack,Household,146,209,67,14,SUP008,63
+P045,Light Bulb,Household,80,111,68,12,SUP008,31
+P046,Ice Cream 500ml,Frozen,314,400,77,6,SUP006,86
+P047,Frozen Peas 500g,Frozen,419,513,107,10,SUP006,94
+P048,Chicken Nuggets 500g,Frozen,529,698,54,11,SUP006,169
+P049,Frozen Paratha,Frozen,224,281,81,11,SUP006,57
+P050,Frozen Pizza,Frozen,420,550,65,10,SUP006,130
